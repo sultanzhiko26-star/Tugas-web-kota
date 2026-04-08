@@ -1,0 +1,180 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY – BACKGROUND GLOBAL */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background:
+        linear-gradient(
+            rgba(245, 247, 250, 0.9),
+            rgba(245, 247, 250, 0.9)
+        ),
+        url("pemandangan.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* efek elegan */
+    color: #333;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1abc9c, #2c3e50);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* NAV */
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #f1c40f;
+}
+
+/* CONTAINER */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 0;
+}
+
+/* SECTION – CARD */
+section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px;
+    margin-bottom: 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+    border-left: 6px solid #1abc9c;
+    padding-left: 12px;
+}
+
+/* SERVICES */
+#services ul {
+    padding-left: 20px;
+}
+
+#services li {
+    margin-bottom: 8px;
+}
+
+/* GALLERY */
+.gallery {
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* VIDEO & AUDIO */
+.gallery video,
+.gallery audio {
+    width: 50%;
+    max-width: 200px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+thead {
+    background: #1abc9c;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+tbody tr:hover {
+    background: #eafaf6;
+}
+
+/* FOOTER */
+footer {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("pemandangan.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+footer a {
+    color: #f1c40f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
